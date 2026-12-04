@@ -1,0 +1,10 @@
+ABB IRB 1200-5/0.9 visual meshes
+
+Source:
+  ROS-Industrial, ros-industrial/abb
+  abb_irb1200_support/meshes/irb1200_5_90/visual
+  https://github.com/ros-industrial/abb/tree/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb1200_support
+
+The mesh files are redistributed unmodified under the Apache License 2.0.
+See LICENSE in this directory. The corresponding URDF joint origins and axes
+are used by Motion Studio to articulate these visual links.

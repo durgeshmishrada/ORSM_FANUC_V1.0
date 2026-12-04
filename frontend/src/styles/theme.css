@@ -1,0 +1,96 @@
+/*
+ * OMINISIGHT theme tokens — one source of colour for the whole web app.
+ * The active theme is <html data-theme="dark|light">, set by app/theme.tsx (stored per browser).
+ */
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --o-bg: #0E1116;
+  --o-surface: #161B22;
+  --o-raised: #1B212A;
+  --o-dim: #12161C;
+  --o-line: #232A33;
+  --o-border: #2E3641;
+  --o-field-border: #3A4350;
+  --o-text: #E6EDF3;
+  --o-body: #B8C2CE;
+  --o-muted: #A3AEBB;
+  --o-faint: #8E99A6;
+  --o-accent: #F2A93B;          /* amber: brand action colour */
+  --o-accent-hover: #FFC56B;
+  --o-on-accent: #1A1300;
+  --o-accent-text: #F2A93B;     /* amber used as text */
+  --o-accent-soft: rgba(242, 169, 59, 0.12);
+  --o-teal: #4FC3B5;
+  --o-series-1: #338ced;        /* chart data hue (validated palette, dark step) */
+  --o-grid-line: #262D37;
+  --o-ref-line: #8E99A6;
+  --o-scrim: rgba(5, 8, 12, 0.78);
+  --o-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  --o-card-shadow: none;
+
+  /* status colours: always paired with a text label, never colour alone */
+  --o-ok: #7FDCD0;
+  --o-ok-bg: rgba(79, 195, 181, 0.14);
+  --o-ok-border: rgba(79, 195, 181, 0.4);
+  --o-bad: #FF8A80;
+  --o-bad-bg: rgba(255, 122, 112, 0.14);
+  --o-bad-border: rgba(255, 122, 112, 0.45);
+  --o-warn: #F7BE65;
+  --o-warn-bg: rgba(242, 169, 59, 0.14);
+  --o-warn-border: rgba(242, 169, 59, 0.45);
+  --o-idle: #A3AEBB;
+  --o-idle-bg: rgba(163, 174, 187, 0.1);
+  --o-idle-border: #3A4350;
+  color: #E6EDF3;
+  background: #0E1116;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --o-bg: #F6F7F9;
+  --o-surface: #FFFFFF;
+  --o-raised: #FFFFFF;
+  --o-dim: #EEF0F3;
+  --o-line: #E1E5EA;
+  --o-border: #DDE2E8;
+  --o-field-border: #B8C0CB;
+  --o-text: #11161D;
+  --o-body: #3A4452;
+  --o-muted: #4A5563;
+  --o-faint: #5B6574;
+  --o-accent: #F2A93B;
+  --o-accent-hover: #FFC56B;
+  --o-on-accent: #1A1300;
+  --o-accent-text: #9A5800;
+  --o-accent-soft: #FDF1DC;
+  --o-teal: #0B8577;
+  --o-series-1: #257de0;        /* chart data hue (validated palette, light step) */
+  --o-grid-line: #E6E9EE;
+  --o-ref-line: #6B7584;
+  --o-scrim: rgba(17, 22, 29, 0.45);
+  --o-shadow: 0 24px 60px rgba(17, 22, 29, 0.18);
+  --o-card-shadow: 0 1px 3px rgba(17, 22, 29, 0.06);
+
+  --o-ok: #0B6B60;
+  --o-ok-bg: #E2F6F3;
+  --o-ok-border: #A6DDD5;
+  --o-bad: #B42318;
+  --o-bad-bg: #FDECEA;
+  --o-bad-border: #F4B8B2;
+  --o-warn: #8A4F00;
+  --o-warn-bg: #FDF1DC;
+  --o-warn-border: #EDCB91;
+  --o-idle: #4A5563;
+  --o-idle-bg: #EEF0F3;
+  --o-idle-border: #C9D0D9;
+  color: #11161D;
+  background: #F6F7F9;
+}
+
+html,
+body {
+  background: var(--o-bg);
+  color: var(--o-text);
+}

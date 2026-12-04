@@ -1,0 +1,14 @@
+.env
+data/
+Trash/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+.claude/settings.local.json
+.melsec/
+*.pyc
+# GitHub rejects files >100 MB
+Fanuc_steps/fanuc-m20id-25/FANUC_M-20iD_25_assembly.step
+# Vendor manual (copyrighted, 25 MB)
+*Maintenance Manual.pdf

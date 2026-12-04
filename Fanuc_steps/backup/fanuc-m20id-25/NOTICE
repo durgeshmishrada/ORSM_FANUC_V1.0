@@ -1,0 +1,12 @@
+FANUC M-20iD/25 visual meshes
+
+Source:
+  FANUC CORPORATION, FANUC-CORPORATION/fanuc_description
+  fanuc_m20_description/meshes/m20_25_18d/visual  (m20_25_18d = M-20iD/25)
+  https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_m20_description
+
+The package declares the Apache License 2.0 (package.xml: <license>Apache-2.0</license>).
+The mesh files and m20_25_18d_urdf_macro.xacro are redistributed unmodified; a copy of the license is included in LICENSE.
+Joint origins, axes and limits follow that URDF:
+  J1 z +0.425 (axis +z), J2 x +0.075 (axis +y), J3 z +0.840 (axis -y),
+  J4 z +0.215 (axis -x), J5 x +0.890 (axis -y), J6 at J5 (axis -x), flange x +0.090.

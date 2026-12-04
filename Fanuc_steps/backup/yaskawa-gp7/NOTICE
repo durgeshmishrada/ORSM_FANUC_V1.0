@@ -1,0 +1,11 @@
+Yaskawa MOTOMAN GP7 visual meshes
+
+Source:
+  ROS-Industrial, ros-industrial/motoman
+  motoman_gp7_support/meshes/visual
+  https://github.com/ros-industrial/motoman/tree/846fbbc57c60223f12bf4795ea6404982d57709e/motoman_gp7_support
+
+The mesh files are redistributed unmodified. The upstream package declares
+BSD-3-Clause in package.xml; its license terms are included in LICENSE.
+Joint origins, axes, and limits are based on the matching ROS-Industrial
+xacro/URDF model.

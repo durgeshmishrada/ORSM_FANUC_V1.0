@@ -1,0 +1,10 @@
+FANUC LR Mate 200iD/7L visual meshes
+
+Source:
+  ROS-Industrial, ros-industrial/fanuc
+  fanuc_lrmate200id_support/meshes/lrmate200id and lrmate200id7l
+  https://github.com/ros-industrial/fanuc/tree/d8f42bd73584b255df87098395512538882caea1/fanuc_lrmate200id_support
+
+The mesh files are redistributed unmodified. The upstream package license is
+included in LICENSE. Joint origins, axes, and limits are based on the matching
+ROS-Industrial xacro/URDF model.

@@ -1,0 +1,10 @@
+FANUC R-2000iC/165F visual meshes
+
+Source:
+  FANUC CORPORATION, FANUC-CORPORATION/fanuc_description
+  fanuc_r2000_description/meshes/r2000ic_165f/visual
+  https://github.com/FANUC-CORPORATION/fanuc_description/tree/fb40c9803a826ba68c7c8e28ba904a25efa7fcd2/fanuc_r2000_description
+
+The package declares the Apache License 2.0 (package.xml: <license>Apache-2.0</license>).
+The mesh files are redistributed unmodified; a copy of the license is included in LICENSE.
+Joint origins, axes and limits follow the matching URDF of the same package.
